@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TGM Suisse KIG &ndash; Premium Automobile</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===================== HEADER / NAV ===================== -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#hero" class="nav-logo">
+                <svg class="logo-svg" viewBox="0 0 270 82" xmlns="http://www.w3.org/2000/svg" aria-label="TGM Suisse KIG">
+                    <path class="lcar" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+                        d="M10,62 C12,57 18,51 28,46 C38,39 54,33 72,28 C88,24 110,23 130,25 L136,20 C148,16 162,16 176,20 C188,17 201,20 210,26 C218,31 222,40 224,49 L242,53 C250,55 258,59 260,64 L260,68 L234,68 C232,59 224,53 214,53 C204,53 196,59 194,68 L72,68 C70,59 62,53 52,53 C42,53 34,59 32,68 L10,68 Z"/>
+                    <path class="lglass" fill="none" stroke-width="1.5"
+                        d="M72,28 C69,36 68,46 70,56 L136,56 L136,25"/>
+                    <path class="lglass" fill="none" stroke-width="1.5"
+                        d="M176,20 C176,28 175,40 173,56 L194,56"/>
+                    <path class="lcar" fill="none" stroke-width="2.2" stroke-linecap="round"
+                        d="M210,26 L206,16 L264,18 L262,26"/>
+                    <text x="6" y="80" class="ltgm">TGM</text>
+                    <rect x="113" y="73" width="34" height="3.2" class="lred"/>
+                    <rect x="113" y="77.2" width="34" height="1.8" class="lwht"/>
+                    <rect x="113" y="80" width="34" height="3.2" class="lred"/>
+                    <text x="152" y="82" class="lsui">SUISSE</text>
+                </svg>
+            </a>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#hero"      class="nav-link">Home</a></li>
+                <li><a href="#inventory" class="nav-link">Fahrzeuge</a></li>
+                <li><a href="#about"     class="nav-link">Über uns</a></li>
+                <li><a href="#contact"   class="nav-link">Kontakt</a></li>
+            </ul>
+
+            <a href="tel:+41000000000" class="btn btn-primary nav-cta">Jetzt anrufen</a>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Menu öffnen">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ===================== HERO ===================== -->
+        <section class="hero" id="hero">
+            <div class="hero-bg"></div>
+            <div class="container hero-content">
+                <span class="eyebrow">Premium Automobile &mdash; Schweiz</span>
+                <h1>Ihr Spezialist für<br><em>exklusive Fahrzeuge</em></h1>
+                <p class="hero-sub">Handverlesene Premium- und Luxusfahrzeuge.<br>Qualität, Transparenz und Vertrauen seit über 10 Jahren.</p>
+                <div class="hero-actions">
+                    <a href="#inventory" class="btn btn-primary btn-lg">Fahrzeuge entdecken</a>
+                    <a href="#contact"   class="btn btn-ghost btn-lg">Kontakt aufnehmen</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== STATS BAR ===================== -->
+        <section class="stats-bar">
+            <div class="container stats-grid">
+                <div class="stat">
+                    <strong>50+</strong>
+                    <span>Premium Fahrzeuge</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <strong>10+</strong>
+                    <span>Jahre Erfahrung</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <strong>500+</strong>
+                    <span>Zufriedene Kunden</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <strong>100%</strong>
+                    <span>Schweizer Qualität</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== INVENTORY ===================== -->
+        <section class="section" id="inventory">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Unser Angebot</span>
+                    <h2>Aktuelle Fahrzeuge</h2>
+                    <p>Entdecken Sie unsere exklusive Auswahl an Premium-Automobilen</p>
+                </div>
+
+                <!-- Filter -->
+                <div class="filter-bar" id="filterBar">
+                    <button class="filter-btn active" data-filter="all">Alle</button>
+                    <button class="filter-btn" data-filter="limousine">Limousine</button>
+                    <button class="filter-btn" data-filter="suv">SUV</button>
+                    <button class="filter-btn" data-filter="sportwagen">Sportwagen</button>
+                    <button class="filter-btn" data-filter="kombi">Kombi</button>
+                </div>
+
+                <!-- Car Grid -->
+                <div class="cars-grid" id="carsGrid">
+
+                    <!-- 1: Mercedes S 580 -->
+                    <article class="car-card reveal" data-category="limousine">
+                        <div class="car-img-wrap">
+                            <img
+                                src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=800&h=500&fit=crop&q=80"
+                                alt="Mercedes-Benz S 580"
+                                loading="lazy"
+                                onerror="this.style.opacity='0'"
+                            >
+                            <span class="badge badge-new">Neueingang</span>
+                        </div>
+                        <div class="car-body">
+                            <div class="car-brand">Mercedes-Benz</div>
+                            <h3 class="car-model">S 580 4MATIC AMG Line</h3>
+                            <p class="car-desc">Flagship-Luxuslimousine mit MBUX Hyperscreen, Burmester 4D-Surround und Hinterachslenkung. Aussergewöhnlicher Komfort trifft überlegene Performance.</p>
+                            <div class="car-specs">
+                                <div class="spec"><span class="spec-label">Jahrgang</span><span>2022</span></div>
+                                <div class="spec"><span class="spec-label">Kilometerstand</span><span>12&apos;000 km</span></div>
+                                <div class="spec"><span class="spec-label">Treibstoff</span><span>Benzin</span></div>
+                                <div class="spec"><span class="spec-label">Getriebe</span><span>Automatik</span></div>
+                            </div>
+                            <div class="car-footer">
+                                <div class="car-price">CHF 139&apos;900</div>
+                                <a href="#contact" class="btn btn-primary btn-sm">Anfragen</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 2: BMW M5 -->
+                    <article class="car-card reveal" data-category="limousine">
+                        <div class="car-img-wrap">
+                            <img
+                                src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800&h=500&fit=crop&q=80"
+                                alt="BMW M5 Competition"
+                                loading="lazy"
+                                onerror="this.style.opacity='0'"
+                            >
+                            <span class="badge badge-hot">Hot Deal</span>
+                        </div>
+                        <div class="car-body">
+                            <div class="car-brand">BMW</div>
+                            <h3 class="car-model">M5 Competition</h3>
+                            <p class="car-desc">625 PS V8 Bi-Turbo mit M xDrive Allradantrieb. Der Inbegriff der Sportlimousine &ndash; kompromisslos auf der Rennstrecke, alltagstauglich auf der Strasse.</p>
+                            <div class="car-specs">
+                                <div class="spec"><span class="spec-label">Jahrgang</span><span>2021</span></div>
+                                <div class="spec"><span class="spec-label">Kilometerstand</span><span>28&apos;500 km</span></div>
+                                <div class="spec"><span class="spec-label">Treibstoff</span><span>Benzin</span></div>
+                                <div class="spec"><span class="spec-label">Getriebe</span><span>Automatik</span></div>
+                            </div>
+                            <div class="car-footer">
+                                <div class="car-price">CHF 89&apos;500</div>
+                                <a href="#contact" class="btn btn-primary btn-sm">Anfragen</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 3: Porsche 911 -->
+                    <article class="car-card reveal" data-category="sportwagen">
+                        <div class="car-img-wrap">
+                            <img
+                                src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&h=500&fit=crop&q=80"
+                                alt="Porsche 911 Carrera S"
+                                loading="lazy"
+                                onerror="this.style.opacity='0'"
+                            >
+                        </div>
+                        <div class="car-body">
+                            <div class="car-brand">Porsche</div>
+                            <h3 class="car-model">911 Carrera S</h3>
+                            <p class="car-desc">450 PS Sechszylinder-Boxer mit PDK-Getriebe. Der ikonischste Sportwagen der Welt &ndash; präzise, leidenschaftlich und zeitlos elegant.</p>
+                            <div class="car-specs">
+                                <div class="spec"><span class="spec-label">Jahrgang</span><span>2022</span></div>
+                                <div class="spec"><span class="spec-label">Kilometerstand</span><span>9&apos;200 km</span></div>
+                                <div class="spec"><span class="spec-label">Treibstoff</span><span>Benzin</span></div>
+                                <div class="spec"><span class="spec-label">Getriebe</span><span>PDK</span></div>
+                            </div>
+                            <div class="car-footer">
+                                <div class="car-price">CHF 149&apos;900</div>
+                                <a href="#contact" class="btn btn-primary btn-sm">Anfragen</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 4: Audi RS6 -->
+                    <article class="car-card reveal" data-category="kombi">
+                        <div class="car-img-wrap">
+                            <img
+                                src="https://images.unsplash.com/photo-1606152421802-db97b9c7a11b?w=800&h=500&fit=crop&q=80"
+                                alt="Audi RS6 Avant"
+                                loading="lazy"
+                                onerror="this.style.opacity='0'"
+                            >
+                            <span class="badge badge-new">Neueingang</span>
+                        </div>
+                        <div class="car-body">
+                            <div class="car-brand">Audi</div>
+                            <h3 class="car-model">RS6 Avant Performance</h3>
+                            <p class="car-desc">630 PS V8 mit Mild-Hybridantrieb. Der RS6 verbindet Familie und Sportwagen auf einzigartige Weise &ndash; mit Platz für fünf und Rennstrecken-DNA.</p>
+                            <div class="car-specs">
+                                <div class="spec"><span class="spec-label">Jahrgang</span><span>2023</span></div>
+                                <div class="spec"><span class="spec-label">Kilometerstand</span><span>8&apos;800 km</span></div>
+                                <div class="spec"><span class="spec-label">Treibstoff</span><span>Mild-Hybrid</span></div>
+                                <div class="spec"><span class="spec-label">Getriebe</span><span>Automatik</span></div>
+                            </div>
+                            <div class="car-footer">
+                                <div class="car-price">CHF 119&apos;900</div>
+                                <a href="#contact" class="btn btn-primary btn-sm">Anfragen</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 5: Range Rover -->
+                    <article class="car-card reveal" data-category="suv">
+                        <div class="car-img-wrap">
+                            <img
+                                src="https://images.unsplash.com/photo-1519245659620-e859806a8d3b?w=800&h=500&fit=crop&q=80"
+                                alt="Range Rover Autobiography"
+                                loading="lazy"
+                                onerror="this.style.opacity='0'"
+                            >
+                        </div>
+                        <div class="car-body">
+                            <div class="car-brand">Land Rover</div>
+                            <h3 class="car-model">Range Rover Autobiography</h3>
+                            <p class="car-desc">Das Nonplusultra der Luxus-SUVs. Handgenähtes Leder, 4-Zonen-Klimaautomatik und das Air Suspension System machen jeden Kilometer zum Erlebnis.</p>
+                            <div class="car-specs">
+                                <div class="spec"><span class="spec-label">Jahrgang</span><span>2022</span></div>
+                                <div class="spec"><span class="spec-label">Kilometerstand</span><span>15&apos;000 km</span></div>
+                                <div class="spec"><span class="spec-label">Treibstoff</span><span>Diesel</span></div>
+                                <div class="spec"><span class="spec-label">Getriebe</span><span>Automatik</span></div>
+                            </div>
+                            <div class="car-footer">
+                                <div class="car-price">CHF 129&apos;500</div>
+                                <a href="#contact" class="btn btn-primary btn-sm">Anfragen</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 6: Ferrari -->
+                    <article class="car-card reveal" data-category="sportwagen">
+                        <div class="car-img-wrap">
+                            <img
+                                src="https://images.unsplash.com/photo-1592198084033-aade902d1aae?w=800&h=500&fit=crop&q=80"
+                                alt="Ferrari 488 Spider"
+                                loading="lazy"
+                                onerror="this.style.opacity='0'"
+                            >
+                            <span class="badge badge-excl">Exclusif</span>
+                        </div>
+                        <div class="car-body">
+                            <div class="car-brand">Ferrari</div>
+                            <h3 class="car-model">488 Spider</h3>
+                            <p class="car-desc">670 PS V8 Bi-Turbo &ndash; Open-Air-Fahrspass mit Supersportwagen-Performance auf höchstem Niveau. Vollständige Ferrari-Dokumentation vorhanden.</p>
+                            <div class="car-specs">
+                                <div class="spec"><span class="spec-label">Jahrgang</span><span>2019</span></div>
+                                <div class="spec"><span class="spec-label">Kilometerstand</span><span>11&apos;200 km</span></div>
+                                <div class="spec"><span class="spec-label">Treibstoff</span><span>Benzin</span></div>
+                                <div class="spec"><span class="spec-label">Getriebe</span><span>Doppelkupplung</span></div>
+                            </div>
+                            <div class="car-footer">
+                                <div class="car-price">CHF 249&apos;900</div>
+                                <a href="#contact" class="btn btn-primary btn-sm">Anfragen</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div><!-- /cars-grid -->
+            </div>
+        </section>
+
+        <!-- ===================== ABOUT ===================== -->
+        <section class="section about-section" id="about">
+            <div class="container about-grid">
+                <div class="about-text reveal">
+                    <span class="eyebrow">Über uns</span>
+                    <h2>TGM Suisse KIG</h2>
+                    <p class="about-lead">Ihr vertrauenswürdiger Partner für den Kauf und Verkauf von Premium-Automobilen in der Schweiz &ndash; ansässig in Bülach, Kanton Zürich.</p>
+                    <p>TGM Suisse KIG ist eine im Handelsregister des Kantons Zürich eingetragene Kollektivgesellschaft (CHE-353.442.510), gegründet 2025 mit einer klaren Mission: Premium-Automobile mit höchsten Qualitätsstandards anzubieten &ndash; kompetent, diskret und auf Augenhöhe.</p>
+                    <p>Wir pflegen ein handverlesenes Inventar aus den besten Marken der Welt. Jedes Fahrzeug wird sorgfältig geprüft und professionell aufbereitet, bevor es in unsere Ausstellung kommt.</p>
+
+                    <ul class="check-list">
+                        <li>
+                            <span class="check-icon"></span>
+                            <div>
+                                <strong>Geprüfte Fahrzeughistorie</strong>
+                                <p>Vollständige Dokumentation und Fahrzeughistorie für jedes Auto</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="check-icon"></span>
+                            <div>
+                                <strong>Transparente Beratung</strong>
+                                <p>Ehrliche und kompetente Beratung ohne versteckte Kosten</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="check-icon"></span>
+                            <div>
+                                <strong>Einfache Finanzierung</strong>
+                                <p>Massgeschneiderte Finanzierungslösungen für jeden Bedarf</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="check-icon"></span>
+                            <div>
+                                <strong>Lieferung in die ganze Schweiz</strong>
+                                <p>Wir liefern Ihr Fahrzeug bequem zu Ihnen nach Hause</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="about-cards reveal">
+                    <div class="about-card">
+                        <div class="about-card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 18.75h-9m9 0a3 3 0 013 3h-15a3 3 0 013-3m9 0v-3.375c0-.621-.503-1.125-1.125-1.125h-.871M7.5 18.75v-3.375c0-.621.504-1.125 1.125-1.125h.872m5.007 0H9.497m5.007 0a7.454 7.454 0 01-.982-3.172M9.497 14.25a7.454 7.454 0 00.981-3.172M5.25 4.236c-.982.143-1.954.317-2.916.52A6.003 6.003 0 007.73 9.728M5.25 4.236V4.5c0 2.108.966 3.99 2.48 5.228M5.25 4.236V2.721C7.456 2.41 9.71 2.25 12 2.25c2.291 0 4.545.16 6.75.47v1.516M7.73 9.728a6.726 6.726 0 002.748 1.35m8.272-6.842V4.5c0 2.108-.966 3.99-2.48 5.228m2.48-5.492a46.32 46.32 0 012.916.52 6.003 6.003 0 01-5.395 4.972m0 0a6.726 6.726 0 01-2.749 1.35m0 0a6.772 6.772 0 01-3.044 0"/></svg>
+                        </div>
+                        <strong>Premium Qualität</strong>
+                        <p>Jedes Fahrzeug wird von unseren Experten geprüft und aufbereitet</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="about-card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z"/></svg>
+                        </div>
+                        <strong>Persönlicher Service</strong>
+                        <p>Individuelle Betreuung von der ersten Anfrage bis zur Übergabe</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="about-card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg>
+                        </div>
+                        <strong>Schweizer Vertrauen</strong>
+                        <p>Verwurzelt in der Schweizer Qualitäts- und Vertrauenstradition</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== CONTACT ===================== -->
+        <section class="section contact-section" id="contact">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Kontakt</span>
+                    <h2>Sprechen Sie uns an</h2>
+                    <p>Unser Team steht Ihnen für alle Fragen gerne zur Verfügung</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info reveal">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
+                            </div>
+                            <div>
+                                <strong>Adresse</strong>
+                                <p>Fabrikstrasse 15a<br>8180 Bülach, Schweiz</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+                            </div>
+                            <div>
+                                <strong>Telefon</strong>
+                                <p><a href="tel:+41000000000">+41 00 000 00 00</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
+                            </div>
+                            <div>
+                                <strong>E-Mail</strong>
+                                <p><a href="mailto:tgm-suisse@outlook.com">tgm-suisse@outlook.com</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                            </div>
+                            <div>
+                                <strong>Öffnungszeiten</strong>
+                                <p>Mo&ndash;Fr: 09:00 &ndash; 18:00 Uhr<br>Sa: 10:00 &ndash; 16:00 Uhr</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="contact-form reveal" id="contactForm" onsubmit="handleSubmit(event)">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">Vorname</label>
+                                <input type="text" id="firstName" name="firstName" placeholder="Max" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Nachname</label>
+                                <input type="text" id="lastName" name="lastName" placeholder="Mustermann" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-Mail-Adresse</label>
+                            <input type="email" id="email" name="email" placeholder="max@beispiel.ch" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Telefon <span class="optional">(optional)</span></label>
+                            <input type="tel" id="phone" name="phone" placeholder="+41 00 000 00 00">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Ihre Nachricht</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Welches Fahrzeug interessiert Sie? Wie können wir Ihnen helfen?" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Nachricht senden</button>
+                        <div class="form-success" id="formSuccess">
+                            Vielen Dank! Wir melden uns so schnell wie möglich bei Ihnen.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <svg class="logo-svg" viewBox="0 0 270 82" xmlns="http://www.w3.org/2000/svg" aria-label="TGM Suisse KIG">
+                    <path class="lcar" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+                        d="M10,62 C12,57 18,51 28,46 C38,39 54,33 72,28 C88,24 110,23 130,25 L136,20 C148,16 162,16 176,20 C188,17 201,20 210,26 C218,31 222,40 224,49 L242,53 C250,55 258,59 260,64 L260,68 L234,68 C232,59 224,53 214,53 C204,53 196,59 194,68 L72,68 C70,59 62,53 52,53 C42,53 34,59 32,68 L10,68 Z"/>
+                    <path class="lglass" fill="none" stroke-width="1.5"
+                        d="M72,28 C69,36 68,46 70,56 L136,56 L136,25"/>
+                    <path class="lglass" fill="none" stroke-width="1.5"
+                        d="M176,20 C176,28 175,40 173,56 L194,56"/>
+                    <path class="lcar" fill="none" stroke-width="2.2" stroke-linecap="round"
+                        d="M210,26 L206,16 L264,18 L262,26"/>
+                    <text x="6" y="80" class="ltgm">TGM</text>
+                    <rect x="113" y="73" width="34" height="3.2" class="lred"/>
+                    <rect x="113" y="77.2" width="34" height="1.8" class="lwht"/>
+                    <rect x="113" y="80" width="34" height="3.2" class="lred"/>
+                    <text x="152" y="82" class="lsui">SUISSE</text>
+                </svg>
+                <p>Ihr vertrauenswürdiger Partner für Premium-Automobile in der Schweiz.</p>
+            </div>
+            <div class="footer-nav">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#inventory">Fahrzeuge</a></li>
+                    <li><a href="#about">Über uns</a></li>
+                    <li><a href="#contact">Kontakt</a></li>
+                </ul>
+            </div>
+            <div class="footer-nav">
+                <h4>Fahrzeuge</h4>
+                <ul>
+                    <li><a href="#inventory">Limousinen</a></li>
+                    <li><a href="#inventory">SUV</a></li>
+                    <li><a href="#inventory">Sportwagen</a></li>
+                    <li><a href="#inventory">Kombis</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Kontakt</h4>
+                <p>Fabrikstrasse 15a<br>8180 Bülach</p>
+                <p><a href="tel:+41000000000">+41 00 000 00 00</a></p>
+                <p><a href="mailto:tgm-suisse@outlook.com">tgm-suisse@outlook.com</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>&copy; 2025 TGM Suisse KIG &middot; CHE-353.442.510 &middot; Kollektivgesellschaft &middot; Bülach ZH</p>
+                <p><a href="#">Datenschutz</a> &middot; <a href="#">Impressum</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
